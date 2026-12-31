@@ -1,7 +1,7 @@
 # MCP server
 
 
-> The hosted MCP server clients connect to, and the desktop app&#39;s own process: one tool per CLI command, dry run first for anything that changes state.
+> The hosted MCP server clients connect to, and the desktop app's own process: one tool per CLI command, dry run first for anything that changes state.
 
 
 The MCP server lets an AI assistant, such as Claude, ChatGPT or Cursor, work
@@ -137,7 +137,7 @@ its commands (`blowhorn`, `blowhorn-axi` and `blowhorn-mcp`) to
 app's own command, which contains the line
 `Managed by Blowhorn installer`. Any other file at that path is left
 alone, and `BLOWHORN_MCP_CLI` must then name the `blowhorn` executable
-you want instead. The app runs on macOS.
+you want instead. That is the app on a Mac; the Windows app's folder follows.
 
 #### The `blowhorn-mcp` command
 
@@ -168,7 +168,7 @@ On Windows (the preview) there is no `~/.local/bin`: the app ships
 `blowhorn-mcp.exe` beside `blowhorn.exe` in
 `%LOCALAPPDATA%\Programs\blowhorn-desktop\resources\engine\bin`, a copy of the
 same program that starts the server because of its name, and puts that
-folder on your user `PATH` when you press Continue in setup. As on macOS,
+folder on your user `PATH` when you press Continue in setup. As on a Mac,
 it is not a command to put in a client config.
 
 | Fact | With the app |
@@ -298,8 +298,7 @@ Every tool carries the standard MCP hints, and they follow from
 
 `destructiveHint` tells a client whether a changing tool can take
 something away. False means the tool only adds new things, such as a
-post, a comment, a follow, a star, a Slack message, an accepted
-invitation, a new record or a reaction. Blowhorn's own bookkeeping on
+post, a comment, a follow, a star, a Slack message, an accepted invitation, a new record or a reaction. Blowhorn's own bookkeeping on
 the record it just acted on, such as marking a content item as posted,
 does not count as changing what exists.
 

@@ -1,7 +1,7 @@
 # Uninstall Blowhorn
 
 
-> Remove the app, the service, the extension host and the checkout&#39;s build products. macOS only.
+> Remove the app, the service, the extension host and the checkout's build products. macOS only.
 
 
 
@@ -108,6 +108,9 @@ Kept at the end, and named:
 
 A `data/profiles/` folder left by an older version is
 never named and never touched: your profiles live in your Blowhorn account.
+A folder from it that Blowhorn already moved into your account's own folder
+([Profile folders from an older version](/docs/reference/profiles/#profile-folders-from-an-older-version))
+is part of `data/accounts/`, and is kept or removed with it.
 
 The checkout itself (for example `~/code/blowhorn`, with `tools/uninstall.sh` in it)
 is never removed, under any flag, and the summary names it. Delete that folder

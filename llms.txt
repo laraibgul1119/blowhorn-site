@@ -3,7 +3,7 @@
 > Blowhorn is a social media console that takes one message and broadcasts, reposts and amplifies it across every profile and platform your community runs, on autopilot. Runs on your computer.
 
 ## Pages
-- [Blowhorn: not a bot, it's you](https://blowhorn.ai/index.md): Blowhorn is a social media console. Write one post, and it posts, reposts, and amplifies it across your LinkedIn, X, Reddit, Hacker News, Bluesky, GitHub, Slack, YouTube and more, from your own computers, as you.
+- [Blowhorn: social media console, not a bot](https://blowhorn.ai/index.md): Blowhorn is a social media console. Write one post, and it posts, reposts, and amplifies it across your LinkedIn, X, Reddit, Hacker News, Bluesky, GitHub, Slack, YouTube and more, from your own computers, as you.
 - [Meet Major Blowhorn](https://blowhorn.ai/major/index.md): The life, legend and loud opinions of Major Blowhorn, Blowhorn's drill sergeant rooster, and his horn, Old Thunderlung. Dispatches from the barracks, updated as his story unfolds.
 - [Pricing](https://blowhorn.ai/pricing/index.md): Blowhorn is free during early access, with no limits on voices or platforms. Paid plans aren't set yet. Here's what a voice is and how plans will count them.
 - [Brand](https://blowhorn.ai/brand/index.md): The Blowhorn logo, wordmark, colors, type, Major Blowhorn and Old Thunderlung, with the rules for using them and two kits to download.
@@ -106,14 +106,8 @@
 - [Blowhorn for DeepSeek](https://blowhorn.ai/agents/deepseek/index.md): Run Blowhorn from a DeepSeek-powered agent harness: the same CLI, the same JSON, whichever terminal agent you point at DeepSeek.
 - [The Blowhorn CLI](https://blowhorn.ai/agents/cli/index.md): The Blowhorn CLI does everything the desktop app does: schedule, queue, post, amplify and pause, with JSON output any script or agent can drive.
 
-## Coming-Soons
-- [Coming-Soons](https://blowhorn.ai/coming-soon/index.md)
-
-
-- [Thanks](https://blowhorn.ai/coming-soon/thanks/index.md): Your signup for Blowhorn notifications is saved.
-
 ## Blowhorn docs
-- [Blowhorn docs](https://blowhorn.ai/docs/index.md): Tutorials, how-to guides, reference, and explanation for the Blowhorn app for macOS.
+- [Blowhorn docs](https://blowhorn.ai/docs/index.md): Tutorials, how-to guides, reference, and explanation for the Blowhorn desktop app and Chrome extension.
 
 - [Get started](https://blowhorn.ai/docs/tutorials/index.md): Short lessons that walk you through Blowhorn end to end.
 - [How-to guides](https://blowhorn.ai/docs/how-to/index.md): Reach one goal: steps first, for a reader who knows the basics.
@@ -144,7 +138,9 @@
 - [Check that onboarding still finishes](https://blowhorn.ai/docs/how-to/set-up/check-onboarding/index.md): Run the onboarding happy path against the built app before a release.
 - [Create an account as an agent](https://blowhorn.ai/docs/how-to/set-up/create-an-account-as-an-agent/index.md): Create a Blowhorn account from the command line, with no browser, then verify the emailed code on the same computer.
 - [Install the Chrome extension](https://blowhorn.ai/docs/how-to/set-up/install-the-chrome-extension/index.md): Add the Blowhorn extension in the Blowhorn app or from the Chrome Web Store, or load it unpacked in one profile.
+- [Send a post on a plan without scheduling](https://blowhorn.ai/docs/how-to/publish/send-on-the-free-plan/index.md): On a plan that does not include scheduling, a real send waits for your press in the app. Where the press is, and what waits.
 - [Map Blowhorn profiles to Chrome profiles](https://blowhorn.ai/docs/how-to/set-up/map-chrome-profiles/index.md): Say which real Chrome profile each Blowhorn profile belongs to on this computer.
+- [See your voice count](https://blowhorn.ai/docs/how-to/set-up/see-your-voice-count/index.md): Find how many voices your plan includes, how many you have, and which sit out.
 - [Sign a profile in to each platform](https://blowhorn.ai/docs/how-to/set-up/platform-accounts/index.md): Browser sign-ins, tokens, and app passwords each profile needs before it can post.
 - [Turn on Bluesky](https://blowhorn.ai/docs/how-to/set-up/turn-on-bluesky/index.md): Switch a profile's Bluesky on from the Google Chrome sign-in you already have, with nothing to copy or paste.
 - [Connect Google Drive](https://blowhorn.ai/docs/how-to/set-up/connect-google-drive/index.md): Connect a Google Drive account to your Blowhorn account, from the app or the command line, and rename or disconnect it.
@@ -157,7 +153,7 @@
 - [blowhorn accept](https://blowhorn.ai/docs/reference/cli/accept/index.md): Accept pending LinkedIn connection invitations other people have sent you, one at a time with a randomized pause between each.
 - [Amplify an issue or pull request on GitHub](https://blowhorn.ai/docs/how-to/publish/amplify-on-github/index.md): React to GitHub issues and pull requests from every profile.
 - [blowhorn-desktop-1000](https://blowhorn.ai/docs/reference/error-codes/blowhorn-desktop-1000/index.md): Reading which computers are paused took too long. Error blowhorn-desktop-1000 (ErrDutyReadTimedOut): causes and remediations.
-- [blowhorn analytics](https://blowhorn.ai/docs/reference/cli/analytics/index.md): blowhorn analytics: activities, activity, daily, history, import-exports, operations, pages, posts, rollup.
+- [blowhorn analytics](https://blowhorn.ai/docs/reference/cli/analytics/index.md): blowhorn analytics: activities, activity, daily, export, history, import-exports, operations, pages, posts, rollup, workspace.
 - [blowhorn approvals](https://blowhorn.ai/docs/reference/cli/approvals/index.md): blowhorn approvals: approve, deny, list.
 - [blowhorn auth](https://blowhorn.ai/docs/reference/cli/auth/index.md): blowhorn auth: anonymous-usage-stats, login, logout, share-activity-publicly, signup, status, switch-organization.
 - [blowhorn chrome](https://blowhorn.ai/docs/reference/cli/chrome/index.md): blowhorn chrome: active-tab, attach-chrome, confirm, create-profile, discover, extension-enable, extension-install, extension-mode, extension-status, map, open, open-profile, profiles, remember, spaces-setup, status, suggest, unmap.
@@ -167,7 +163,7 @@
 - [blowhorn communities](https://blowhorn.ai/docs/reference/cli/communities/index.md): List the subreddits a profile's Reddit account has joined, as kept on this computer.
 - [blowhorn config](https://blowhorn.ai/docs/reference/cli/config/index.md): blowhorn config: get, path, set, show.
 - [blowhorn connect](https://blowhorn.ai/docs/reference/cli/connect/index.md): Send personal LinkedIn connection requests to the people on the store's campaign-wide roster, newest applicant first, recording each person processed in the store's connected ledger and draining th...
-- [blowhorn content](https://blowhorn.ai/docs/reference/cli/content/index.md): blowhorn content: approve, delete, get, list, posts, save.
+- [blowhorn content](https://blowhorn.ai/docs/reference/cli/content/index.md): blowhorn content: approve, delete, drive-metadata, get, list, posts, preview, save.
 - [Post to Hacker News](https://blowhorn.ai/docs/how-to/publish/post-to-hacker-news/index.md): Submit links and text posts, comment, and stay within the daily cap.
 - [blowhorn desktop](https://blowhorn.ai/docs/reference/cli/desktop/index.md): blowhorn desktop: activity-kinds, build, install, start, status, update-channel.
 - [blowhorn diagnostics](https://blowhorn.ai/docs/reference/cli/diagnostics/index.md): blowhorn diagnostics: bundle, bundle-preview, case-prepare, case-send.
@@ -186,7 +182,7 @@
 - [blowhorn platforms](https://blowhorn.ai/docs/reference/cli/platforms/index.md): blowhorn platforms: capabilities.
 - [blowhorn post](https://blowhorn.ai/docs/reference/cli/post/index.md): Publish pending posts or amplify existing content across supported platforms.
 - [Star repositories on GitHub](https://blowhorn.ai/docs/how-to/grow/star-on-github/index.md): Star GitHub repositories from every selected profile, over the REST API.
-- [blowhorn profile](https://blowhorn.ai/docs/reference/cli/profile/index.md): blowhorn profile: accounts, auth, create, current, delete, get, list, set, status, switch, update, verify.
+- [blowhorn profile](https://blowhorn.ai/docs/reference/cli/profile/index.md): blowhorn profile: accounts, auth, create, current, delete, get, list, plan set, set, status, switch, update, verify.
 - [blowhorn report](https://blowhorn.ai/docs/reference/cli/report/index.md): Write analytics_report.html into your account's analytics folder, data/accounts/&lt;user id&gt;/analytics/ (data/machine/analytics/ when signed out).
 - [Find conversations on Bluesky](https://blowhorn.ai/docs/how-to/grow/find-on-bluesky/index.md): Search Bluesky posts by query, date, author, and other filters.
 - [blowhorn risk](https://blowhorn.ai/docs/reference/cli/risk/index.md): blowhorn risk: grid, set, show.
@@ -210,7 +206,7 @@
 - [Sweep stalled GitHub assignments](https://blowhorn.ai/docs/how-to/grow/squatter-sweep/index.md): Find assigned-but-stalled issues, nudge the assignee, warn them, and release the assignment on a fixed grace-period progression.
 - [blowhorn unfollow](https://blowhorn.ai/docs/reference/cli/unfollow/index.md): Unfollow one Bluesky account (`--platform` bluesky `--target` &lt;handle&gt;) through the Bluesky API.
 - [blowhorn uninstall](https://blowhorn.ai/docs/reference/cli/uninstall/index.md): Remove Blowhorn from this machine.
-- [blowhorn upgrade](https://blowhorn.ai/docs/reference/cli/upgrade/index.md): Carry this Mac's local data from an earlier home into this one.
+- [blowhorn upgrade](https://blowhorn.ai/docs/reference/cli/upgrade/index.md): Carry this computer's local data from an earlier home into this one.
 - [blowhorn usage](https://blowhorn.ai/docs/reference/cli/usage/index.md): blowhorn usage: record.
 - [blowhorn watch](https://blowhorn.ai/docs/reference/cli/watch/index.md): Search Bluesky, GitHub and Reddit for a query as one profile, and keep what each run finds on this computer, so the next run lists only what is new.
 - [Withdraw stale invitations](https://blowhorn.ai/docs/how-to/grow/withdraw-invitations/index.md): Preview and withdraw old sent invitations to reclaim headroom.
@@ -222,7 +218,7 @@
 - [Collect and read your analytics](https://blowhorn.ai/docs/how-to/measure/analytics/index.md): Collect LinkedIn, X, Bluesky, GitHub and YouTube follower numbers and Slack reactions and replies, read the history, one activity's result and the HTML report.
 - [Review what ran](https://blowhorn.ai/docs/how-to/measure/review-runs/index.md): Read the runs ledger: what each computer did, what failed, and what was a preview.
 - [Change your defaults](https://blowhorn.ai/docs/how-to/settings/defaults/index.md): Set pace, excluded profiles, dry-run default, notifications and logs, in the app or the config file.
-- [Change how the app looks](https://blowhorn.ai/docs/how-to/settings/appearance/index.md): Pick the app's theme, make the side rail and the + button solid or tinted glass, choose whether the desktop shows through, and see how times follow your Mac's clock.
+- [Change how the app looks](https://blowhorn.ai/docs/how-to/settings/appearance/index.md): Pick the app's theme, make the side rail and the + button solid or tinted glass, choose whether the desktop shows through, and see how times follow your computer's clock.
 - [Choose how Blowhorn reaches Chrome](https://blowhorn.ai/docs/how-to/settings/launch-mode/index.md): Stay on the extension default, or attach to your Chrome or launch Blowhorn's own. Advanced.
 - [Choose where Blowhorn works in Chrome](https://blowhorn.ai/docs/how-to/settings/where-blowhorn-works/index.md): Keep Blowhorn's tab beside yours, split beside your tab, or give it a window of its own mostly behind yours, in the app or from the command line.
 - [Watch, pause or take over a run in Chrome](https://blowhorn.ai/docs/how-to/manage/watch-and-take-over-a-run/index.md): Open the Blowhorn side panel to see what Blowhorn is doing in Chrome, pause or stop it, and take over for a sign-in or a check.
@@ -235,7 +231,7 @@
 - [Post to X when it will not confirm](https://blowhorn.ai/docs/how-to/troubleshoot/x-posting/index.md): What Blowhorn reads after Post on X, the classic-mode typing limit, and what to check.
 - [Fix the Chrome extension connection](https://blowhorn.ai/docs/how-to/troubleshoot/extension-connection/index.md): Reconnect the extension, resolve version mismatch, and clear bridge and profile contention.
 - [Fix cannot reach your account](https://blowhorn.ai/docs/how-to/troubleshoot/store-unavailable/index.md): What to do when a command says it cannot reach your Blowhorn account and exits 3.
-- [Fix Blowhorn when its engine won't start](https://blowhorn.ai/docs/how-to/troubleshoot/engine-wont-start/index.md): What to do when the menu-bar popup says Blowhorn's engine couldn't start or isn't responding.
+- [Fix Blowhorn when its engine won't start](https://blowhorn.ai/docs/how-to/troubleshoot/engine-wont-start/index.md): What to do when the popover says Blowhorn's engine couldn't start or isn't responding.
 - [Uninstall Blowhorn](https://blowhorn.ai/docs/how-to/manage/uninstall/index.md): Remove the app, the service, the extension host and the checkout's build products. macOS only.
 - [Run a diagnostics check with Tells](https://blowhorn.ai/docs/how-to/troubleshoot/diagnostics/index.md): Drive one profile to tells.blowhorn.ai under each operating mode, save the reports on this computer, and compare what each mode leaks.
 - [The Blowhorn desktop app bounces in my dock and won't start. Why?](https://blowhorn.ai/docs/how-to/troubleshoot/bounces-in-dock/index.md): What a bouncing dock icon means, and how to get the app open again without a terminal.
@@ -243,7 +239,7 @@
 - [blowhorn-desktop-1001](https://blowhorn.ai/docs/reference/error-codes/blowhorn-desktop-1001/index.md): The Blowhorn service cannot be reached after the update. Error blowhorn-desktop-1001 (ErrServiceUnreachableAfterUpgrade): causes and remediations.
 - [Run Blowhorn Tells](https://blowhorn.ai/docs/how-to/troubleshoot/run-tells/index.md): Check what sites can see about your browser, in Chrome or from a terminal.
 - [System requirements](https://blowhorn.ai/docs/reference/requirements/index.md): What your computer needs to run Blowhorn: macOS, Google Chrome, the compatibility matrix, and a Blowhorn account.
-- [The Blowhorn app, screen by screen](https://blowhorn.ai/docs/reference/use-the-desktop-app/index.md): The menu-bar popover, the console screens, Setup, Settings, and what each one does.
+- [The Blowhorn app, screen by screen](https://blowhorn.ai/docs/reference/use-the-desktop-app/index.md): The popover, the console screens, Setup, Settings, and what each one does.
 - [The menu bar icon](https://blowhorn.ai/docs/reference/menu-bar/index.md): What the Blowhorn icon in the macOS menu bar is for, what a click and a right click do, what each icon state means, and how to turn it off.
 - [The system tray icon](https://blowhorn.ai/docs/reference/system-tray/index.md): What the Blowhorn icon in the Windows system tray is for, where Windows puts it, what a click and a right click do, what each icon state means, and how to turn it off.
 - [Content queue columns and activity states](https://blowhorn.ai/docs/reference/content-queue/index.md): Every content column, what each platform reads from an activity, and what each activity state means.
@@ -254,6 +250,7 @@
 - [Messages and exit codes](https://blowhorn.ai/docs/reference/messages/index.md): Every refusal sentence keyed by its first words, with the cause, the fix, and the exit code.
 - [Chrome extension permissions](https://blowhorn.ai/docs/reference/extension-permissions/index.md): Each permission the Blowhorn extension asks for, the sites it runs on, and why.
 - [Plans and limits](https://blowhorn.ai/docs/reference/plans/index.md): Blowhorn is free during early access, with no tiers and no per-action charges.
+- [Voices and destinations](https://blowhorn.ai/docs/reference/voices-and-destinations/index.md): What counts as a voice, how many each plan includes, what sits out when you have more, and what is never counted.
 - [Get help](https://blowhorn.ai/docs/reference/support/index.md): Where to look first, how to report a problem, and how to report a security issue.
 - [Chrome reference](https://blowhorn.ai/docs/reference/chrome/index.md): The requirements, the mapping commands, the launch modes, the extension default, and Linux differences.
 - [LinkedIn](https://blowhorn.ai/docs/reference/platforms/linkedin/index.md): What Blowhorn can do on LinkedIn, and how each action behaves there.
@@ -285,7 +282,7 @@
 - [What runs when the app is closed](https://blowhorn.ai/docs/explanation/distribution/index.md): The background service, quitting, keep-running, and how updates reach a closed app.
 - [Why flagged invitations are skipped](https://blowhorn.ai/docs/explanation/invitation-safety/index.md): A flagged invitation is LinkedIn warning you, so Blowhorn walks away instead of confirming.
 - [What the analytics numbers mean](https://blowhorn.ai/docs/explanation/analytics/index.md): Measured versus trended counts, what each tile counts, and how fresh the numbers are.
-- [Plans, offline use and lapses](https://blowhorn.ai/docs/explanation/plans/index.md): Why plans count profiles and platforms, the 72-hour offline grace, and why dry runs stay free.
+- [Plans, offline use and lapses](https://blowhorn.ai/docs/explanation/plans/index.md): Why plans count voices and destinations, the 72-hour offline grace, and why dry runs stay free.
 - [You're in control](https://blowhorn.ai/docs/explanation/youre-in-control/index.md): Every worry in one place: getting banned, posting by mistake, posting twice, embarrassing yourself, and AI running away. The controls that stop each one, and where they live.
 - [How the MCP server keeps you in control](https://blowhorn.ai/docs/explanation/mcp-and-safety/index.md): How the MCP server, the CLI, dry runs, confirms and approvals fit together when an AI assistant drives Blowhorn.
 - [blowhorn-desktop-1002](https://blowhorn.ai/docs/reference/error-codes/blowhorn-desktop-1002/index.md): The service registration belongs to an older Blowhorn build. Error blowhorn-desktop-1002 (ErrServiceRegistrationStale): causes and remediations.
@@ -363,6 +360,23 @@
 - [blowhorn-engine-1053](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1053/index.md): The local API serves no operation at this path. Error blowhorn-engine-1053 (ErrLocalApiNotFound): causes and remediations.
 - [blowhorn-engine-1054](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1054/index.md): The local API answers only POST. Error blowhorn-engine-1054 (ErrLocalApiMethodNotAllowed): causes and remediations.
 - [blowhorn-engine-1055](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1055/index.md): The local API failed inside. Error blowhorn-engine-1055 (ErrLocalApiInternal): causes and remediations.
+- [blowhorn-engine-1056](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1056/index.md): Blowhorn could not read whether the change was made. Error blowhorn-engine-1056 (ErrOutcomeUnknown): causes and remediations.
+- [blowhorn-engine-1057](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1057/index.md): A post is over the limit its platform allows, so Blowhorn did not send it. Error blowhorn-engine-1057 (ErrPostOverLimit): causes and remediations.
+- [blowhorn-engine-1058](https://blowhorn.ai/docs/reference/error-codes/blowhorn-engine-1058/index.md): A platform changed its page layout or post-submit URL, so Blowhorn could not complete or verify the step. Error blowhorn-engine-1058 (ErrPlatformDrift): causes and remediations.
+- [blowhorn-extension-1000](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1000/index.md): The Blowhorn app's helper for Chrome is not installed. Error blowhorn-extension-1000 (ErrNativeHostMissing): causes and remediations.
+- [blowhorn-extension-1001](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1001/index.md): The Blowhorn app's helper for Chrome did not start. Error blowhorn-extension-1001 (ErrNativeHostFailed): causes and remediations.
+- [blowhorn-extension-1002](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1002/index.md): The link to the Blowhorn app dropped during a run. Error blowhorn-extension-1002 (ErrBridgeDisconnectedMidRun): causes and remediations.
+- [blowhorn-extension-1003](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1003/index.md): The Blowhorn app is older than this Chrome extension needs. Error blowhorn-extension-1003 (ErrAppOutdatedForExtension): causes and remediations.
+- [blowhorn-extension-1004](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1004/index.md): Chrome refused the extension's request to drive the page. Error blowhorn-extension-1004 (ErrDebuggerRefused): causes and remediations.
+- [blowhorn-extension-1005](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1005/index.md): The Blowhorn extension's background script hit an unexpected error. Error blowhorn-extension-1005 (ErrWorkerError): causes and remediations.
+- [blowhorn-extension-1006](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1006/index.md): The Blowhorn extension hit an unexpected error in a page. Error blowhorn-extension-1006 (ErrContentScriptError): causes and remediations.
+- [blowhorn-extension-1007](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1007/index.md): The extension found nothing to act on for a step. Error blowhorn-extension-1007 (ErrStepNoMatch): causes and remediations.
+- [blowhorn-extension-1008](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1008/index.md): A step in Chrome took too long. Error blowhorn-extension-1008 (ErrStepTimedOut): causes and remediations.
+- [blowhorn-extension-1009](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1009/index.md): Something covered the element a step meant to click. Error blowhorn-extension-1009 (ErrStepIntercepted): causes and remediations.
+- [blowhorn-extension-1010](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1010/index.md): Chrome did not take the typing or the key press. Error blowhorn-extension-1010 (ErrStepInputFailed): causes and remediations.
+- [blowhorn-extension-1011](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1011/index.md): The extension could not read or reach the page. Error blowhorn-extension-1011 (ErrPageFailed): causes and remediations.
+- [blowhorn-extension-1012](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1012/index.md): A download the extension waited for did not arrive. Error blowhorn-extension-1012 (ErrDownloadFailed): causes and remediations.
+- [blowhorn-extension-1013](https://blowhorn.ai/docs/reference/error-codes/blowhorn-extension-1013/index.md): The extension is not allowed on this site yet. Error blowhorn-extension-1013 (ErrSiteNotAllowed): causes and remediations.
 
 ## Open Blowhorn
 - [Open Blowhorn](https://blowhorn.ai/open/index.md): Opens the Blowhorn desktop app.

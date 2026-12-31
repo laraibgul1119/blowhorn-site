@@ -25,7 +25,7 @@ logged, shown, or sent to your account.
 
 Blowhorn's own Chrome trees and the background service's sockets live in `~/.blowhorn`.
 That folder is yours alone: each Blowhorn run closes it to the other people who sign in
-to the same Mac, even when another tool made it open to them.
+to the same computer, even when another tool made it open to them.
 
 Every password, token and app password a run signs in with is a credential in your
 account, never a file on your computer. Every action Blowhorn takes runs on one of your
@@ -33,9 +33,9 @@ computers; Blowhorn never signs in or acts for you from a server.
 
 The daily logs, the run ledger copy, and the scheduler heartbeat live under the log
 directory. The run ledger copy is also counted toward every limit, so keep it: without it
-a computer cannot tell a lost run history from an empty one. The sign-in to your account lives in your keychain, or in a 0600
+a computer cannot tell a lost run history from an empty one. The sign-in to your account lives in your computer's credential store (the Keychain on a Mac, Credential Manager on Windows), or in a 0600
 `cloud-token` file beside `cloud.yaml` outside the engine's folder. A plan attestation,
-once fetched, is kept in your keychain for the offline grace.
+once fetched, is kept in that credential store for the offline grace.
 
 In your account: the content activities, the schedule, the
 profiles and their snippets, the ledgers, the run history, and the analytics. Keeping them
@@ -97,6 +97,30 @@ credentials, session files, the sign-in (`cloud.yaml`, the `cloud-token` file), 
 from your Chrome profile directories. A refusal sentence and an exit
 code are enough to diagnose with.
 
+## How long your analytics history is kept
+
+Your account keeps each analytics reading for the current month and the 24 months before it,
+on every plan. That is the cap, and no plan raises it.
+
+What your plan shows is a separate matter. Free shows the last 30 days in Performance and in
+the commands that read history; the 14-day Solo trial shows everything kept and narrows to the
+plan's window when it ends. Where a view is narrowed, Performance says so, with how far back
+your history is kept, and `blowhorn analytics` prints one line saying the same. Narrowing hides
+nothing from you for good: `blowhorn analytics export` takes out everything kept, raw, as CSV or
+JSON, on every plan.
+
+Five things remove a reading:
+
+1. Age: a reading older than the current month and the 24 before it, removed monthly.
+2. You delete it: a profile's figures, or all analytics, removed at once.
+3. You close your account: everything, within 30 days of closure.
+4. A platform's terms require it, such as withdrawn consent or a post deleted on the platform:
+   what the terms name, as the terms say.
+5. An Enterprise retention rule your organization sets: what the rule names, never longer than
+   the cap.
+
+A lapsed or downgraded plan is none of these.
+
 ## Failure reports
 
 When Blowhorn hits a failure, it queues a failure report on your
@@ -117,6 +141,24 @@ that day, one total for the day follows after the day ends, sent by the
 next scheduled pass or failure report (the app need not be open).
 Nothing is shown when it leaves, and the failure you were looking at
 never waits on it.
+
+Failures in the Chrome extension and in terminal or MCP commands go the
+same way. A report from a terminal or MCP command, or from a step the
+extension took, names where it happened (the extension or the command line). It
+carries only a short description of the context: the command's name,
+the platform's name, the exit code, whether the extension or Chrome's
+debugging connection drove it, the extension's version and Chrome's major
+version. A step the extension could not complete (an element not found, a
+timeout, a click something covered, a page that did not load) is reported
+as that kind of failure and never with the selector, the address or the
+page's text.
+
+States only the extension can see (the app is not installed,
+the link to it dropped during a run, Chrome refused the debugger, or the
+extension raised an error) are handed to the app as one reason from a fixed
+list. The extension's version and Chrome's major version go with it. The app
+reports these states through the same switch, and the extension itself never
+contacts a server.
 
 The app reports the failures the engine cannot see for itself, through
 the same switch and the same queue:
@@ -148,7 +190,9 @@ A report carries exactly these fields:
 - the app (its kind, version, build and channel)
 - your operating system (name, version and architecture)
 - the failure (its surface, its cause name, its code, a redacted
-  one-sentence message, and how many scheduler ticks it skipped)
+  one-sentence message, how many scheduler ticks it skipped, and, from
+  the extension and the command line, a context of the command's name, a
+  platform's name, an exit code, and the extension's and Chrome's versions)
 - the schema contract versions this build speaks
 - a report id for your computer: a random id Blowhorn makes the first
   time it queues a report, used for failure reports only, so repeats from
@@ -173,8 +217,25 @@ starts and on each pass of the background service. The sender sets
 aside, and never retries, a report Cloud refuses as malformed or too
 large, a report Cloud keeps refusing after a few tries, and a report
 older than the 90 days Cloud keeps one; one such report never holds back
-a newer one. Only failure reports go this way: a support request is sent
+a newer one. Failure reports go this way on their own. A support request you write is sent
 only when you submit it.
+
+While Send failure reports is on, Blowhorn can also send a platform-drift
+capture. It does that when a Reddit post cannot find the title field, the body editor or
+the Post button, when Reddit does not land on the post page after Post is
+clicked, or when the posted title is not read back.
+
+The capture is a support
+case marked platform-drift. It includes the command, the platform, the
+selector ladder, the site and the path pattern of each page address, the
+HTTP status, and the Blowhorn, extension, Chrome and operating system
+versions, plus a scrubbed copy of the page. In that copy, known email, token
+and cookie patterns are removed, the values set on input fields are blanked,
+and link addresses lose their query strings and are reduced to a path
+pattern. Other page text and
+attributes, including names, addresses and short text you typed, can remain.
+The same switch turns these captures off. At most five are queued per day,
+and the same fingerprint is not queued again within 24 hours.
 
 You can turn reports off: Settings has a "Send failure reports" switch
 in the Privacy card, beside Usage sharing,
